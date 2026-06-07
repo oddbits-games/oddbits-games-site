@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- SEO Meta Tags -->
+    <title>OddBits Games | Indie Game Development Studio</title>
+    <meta id="meta-description" name="description" content="OddBits Games is a passionate indie game studio creating unique and memorable gaming experiences. Explore our games, learn about our team, and get in touch!">
+    <meta name="keywords" content="indie games, game development, oddbits games, mobile games, pc games, game studio, Hagh Ba Kiye?, حق با کیه؟">
+    <link rel="canonical" href="https://www.oddbitsgames.com" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.oddbitsgames.com">
+    <meta property="og:title" content="OddBits Games | Indie Game Development Studio">
+    <meta property="og:description" content="OddBits Games is a passionate indie game studio creating unique and memorable gaming experiences. Explore our games, learn about our team, and get in touch!">
+    <meta property="og:image" content="https://i.postimg.cc/0Q8NMY9s/Logo.png">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://www.oddbitsgames.com">
+    <meta name="twitter:title" content="OddBits Games | Indie Game Development Studio">
+    <meta name="twitter:description" content="OddBits Games is a passionate indie game studio creating unique and memorable gaming experiences. Explore our games, learn about our team, and get in touch!">
+    <meta name="twitter:image" content="https://i.postimg.cc/0Q8NMY9s/Logo.png">
+    
+    <link rel="icon" type="image/png" href="https://i.postimg.cc/XvHgfyVR/Layer-2.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&family=Vazirmatn:wght@600;700;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Universal transition for theme changes */
+      * {
+        transition: color 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+      body {
+        --bg-light: #f1f5f9; /* slate-100 */
+        --bg-dark: #111827;  /* gray-900 */
+        --accent-light: #b4c4d6; /* slate-300 */
+        --accent-dark: #334155;  /* slate-700 */
+      }
+      .animated-bg {
+        background-color: var(--bg-light);
+        background-image: radial-gradient(circle at 1% 1%, var(--accent-light) 1px, transparent 0), radial-gradient(circle at 99% 99%, var(--accent-light) 1px, transparent 0);
+        background-size: 40px 40px;
+        animation: move-dots 20s linear infinite;
+      }
+      .dark .animated-bg {
+        background-color: var(--bg-dark);
+        background-image: radial-gradient(circle at 1% 1%, var(--accent-dark) 1px, transparent 0), radial-gradient(circle at 99% 99%, var(--accent-dark) 1px, transparent 0);
+      }
+      @keyframes move-dots {
+        0% { background-position: 0 0; }
+        100% { background-position: 40px 40px; }
+      }
+      /* Custom font rule for Persian bold text */
+      html[lang="fa"] b:not(.keep-font),
+      html[lang="fa"] strong:not(.keep-font),
+      html[lang="fa"] .font-semibold:not(.keep-font),
+      html[lang="fa"] .font-bold:not(.keep-font),
+      html[lang="fa"] .font-extrabold:not(.keep-font),
+      html[lang="fa"] .font-black:not(.keep-font) {
+        font-family: 'Vazirmatn', sans-serif;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Tajawal', 'sans-serif'],
+            },
+            transitionTimingFunction: {
+              'cubic-out': 'cubic-bezier(0.22, 1, 0.36, 1)',
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.5s ease-in-out',
+              'fade-out': 'fadeOut 0.5s ease-in-out',
+              'slide-in-up': 'slideInUp 0.5s ease-out',
+            },
+            keyframes: {
+              fadeIn: { '0%': { opacity: 0 }, '100%': { opacity: 1 } },
+              fadeOut: { '0%': { opacity: 1 }, '100%': { opacity: 0 } },
+              slideInUp: {
+                '0%': { opacity: 0, transform: 'translateY(20px)' },
+                '100%': { opacity: 1, transform: 'translateY(0)' },
+              },
+            }
+          },
+        },
+      }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "OddBits Games",
+      "url": "https://www.oddbitsgames.com",
+      "logo": "https://i.postimg.cc/0Q8NMY9s/Logo.png",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "contact@oddbitsgames.com",
+        "contactType": "customer service"
+      },
+      "sameAs": [
+        "https://youtube.com",
+        "https://instagram.com",
+        "https://x.com"
+      ]
+    }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.1.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.1.0/",
+    "react/": "https://esm.sh/react@^19.1.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
